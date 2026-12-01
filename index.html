@@ -245,6 +245,17 @@
             color: var(--text-main);
         }
 
+        .subsection-header {
+            margin-top: 3.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .subsection-title {
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: var(--text-main);
+        }
+
         /* ==========================================================================
            3. BARRA DE NAVEGAÇÃO E LOGÓTIPO DINÂMICO
            ========================================================================== */
@@ -471,8 +482,89 @@
         }
 
         /* ==========================================================================
-           6. PROJETOS ACADÉMICOS (ACADEMIC PROJECTS)
+           6. PROJETOS ACADÉMICOS (ACADEMIC PROJECTS & CAPSTONE)
            ========================================================================== */
+        .capstone-card {
+            background-color: var(--bg-card);
+            border: 1.5px solid var(--accent);
+            border-radius: 0.95rem;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow);
+            display: flex;
+            flex-direction: column;
+            gap: 1.15rem;
+            transition: var(--transition);
+        }
+
+        .capstone-card:hover {
+            box-shadow: var(--shadow-hover);
+            transform: translateY(-3px);
+        }
+
+        .capstone-top {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.65rem;
+        }
+
+        .capstone-pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 0.3rem 0.75rem;
+            background-color: var(--badge-bg);
+            color: var(--badge-text);
+            border-radius: 999px;
+            font-size: 0.76rem;
+            font-weight: 600;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+
+        .capstone-title {
+            font-size: 1.45rem;
+            font-weight: 700;
+            color: var(--text-main);
+        }
+
+        .capstone-context {
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: var(--accent);
+        }
+
+        .capstone-desc {
+            font-size: 0.96rem;
+            color: var(--text-muted);
+            max-width: 880px;
+        }
+
+        .capstone-footer {
+            margin-top: 0.25rem;
+            padding-top: 1.1rem;
+            border-top: 1px solid var(--border-color);
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .capstone-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--accent);
+            transition: var(--transition);
+        }
+
+        .capstone-link:hover {
+            color: var(--accent-hover);
+        }
+
         .projects-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -632,6 +724,44 @@
         .experience-org {
             font-size: 0.9rem;
             color: var(--text-muted);
+        }
+
+        .certifications-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .certification-card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 0.85rem;
+            padding: 1.5rem;
+            box-shadow: var(--shadow);
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            transition: var(--transition);
+        }
+
+        .certification-card:hover {
+            border-color: var(--accent);
+        }
+
+        .certification-link {
+            margin-top: 0.5rem;
+            padding-top: 0.75rem;
+            border-top: 1px solid var(--border-color);
+            display: inline-flex;
+            align-items: center;
+            font-size: 0.86rem;
+            font-weight: 600;
+            color: var(--accent);
+            transition: var(--transition);
+        }
+
+        .certification-link:hover {
+            color: var(--accent-hover);
         }
 
         /* ==========================================================================
@@ -829,14 +959,46 @@
         </section>
 
         <!-- ==================================================================
-             SECÇÃO PROJETOS ACADÉMICOS (ACADEMIC PROJECTS)
+             SECÇÃO PROJETOS ACADÉMICOS (FINAL YEAR CAPSTONE & ACADEMIC PROJECTS)
              ================================================================== -->
         <section id="projects">
             <div class="container">
                 <div class="section-header">
-                    <span class="section-eyebrow">Academic Projects</span>
+                    <span class="section-eyebrow">Final Year Capstone Project &amp; Academic Projects</span>
                     <h2 class="section-title">Projetos Académicos e Técnicos</h2>
                 </div>
+
+                <!-- DESTAQUE DO PROJETO FINAL DE LICENCIATURA -->
+                <article class="capstone-card">
+                    <div class="capstone-top">
+                        <span class="capstone-pill">Final Year Project • In Progress</span>
+                        <span class="capstone-pill">Projeto Final de Licenciatura</span>
+                    </div>
+
+                    <h3 class="capstone-title">Qualidade do Ar Interior e Eficiência Energética em Edifícios: Fitorremediação Passiva de CO2</h3>
+
+                    <p class="capstone-context">
+                        Projeto de Final de Licenciatura em Energia e Ambiente (ESTG — IPG) • Orientação: Prof. Doutor Rui Pitarma
+                    </p>
+
+                    <p class="capstone-desc">
+                        Avaliação experimental e termodinâmica da fitorremediação passiva de CO2 em câmara estanque (1260 L), comparando as vias metabólicas C3 (Chlorophytum comosum) e CAM (Sansevieria trifasciata) sob diferentes espetros luminosos LED (luz branca, neutra, amarela e obscuridade). Transposição de resultados para métricas de engenharia térmica de edifícios: Clean Air Delivery Rate (CADR) e Taxa de Ventilação Equivalente (Qeq) para redução de caudais de AVAC e poupança energética.
+                    </p>
+
+                    <div class="capstone-footer">
+                        <div class="badges-list">
+                            <span class="badge">Qualidade do Ar Interior</span>
+                            <span class="badge">Eficiência Energética</span>
+                            <span class="badge">Fitorremediação (C3 / CAM)</span>
+                            <span class="badge">AVAC &amp; Qeq</span>
+                        </div>
+
+                        <!-- SUBSTITUIR AQUI: Garante que o ficheiro 'projeto-fitorremediacao.pdf' está carregado na raiz do repositório -->
+                        <a href="projeto-fitorremediacao.pdf" target="_blank" rel="noopener noreferrer" class="capstone-link">
+                            <span>Ver Apresentação (PDF) ↗</span>
+                        </a>
+                    </div>
+                </article>
 
                 <div class="projects-grid">
                     <!-- PROJETO 1 -->
@@ -1002,6 +1164,23 @@
                         <span class="experience-meta">Seminários e Fóruns</span>
                         <h3 class="experience-title">Seminário "Incêndios na Serra da Estrela" &amp; 3.ª Edição do Fórum de Empregabilidade</h3>
                         <p class="experience-org">Clubes Rotários da Beira Serra &amp; UPG</p>
+                    </article>
+                </div>
+
+                <div class="subsection-header">
+                    <span class="section-eyebrow">Certifications</span>
+                    <h3 class="subsection-title">Certificações</h3>
+                </div>
+
+                <div class="certifications-grid">
+                    <article class="certification-card">
+                        <span class="experience-meta">Dezembro 2026 • Certificação</span>
+                        <h4 class="experience-title">Net Zero 101: What, Why and How</h4>
+                        <p class="experience-org">United Nations University (UNU-IAS) / UN CC:e-Learn</p>
+                        <!-- SUBSTITUIR AQUI: Garante que o ficheiro 'certificado-onu-netzero.pdf' está carregado na raiz do repositório -->
+                        <a href="certificado-onu-netzero.pdf" target="_blank" rel="noopener noreferrer" class="certification-link">
+                            <span>Ver Certificado (PDF) ↗</span>
+                        </a>
                     </article>
                 </div>
             </div>
