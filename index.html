@@ -245,17 +245,6 @@
             color: var(--text-main);
         }
 
-        .subsection-header {
-            margin-top: 3.5rem;
-            margin-bottom: 1.5rem;
-        }
-
-        .subsection-title {
-            font-size: 1.35rem;
-            font-weight: 700;
-            color: var(--text-main);
-        }
-
         /* ==========================================================================
            3. BARRA DE NAVEGAÇÃO E LOGÓTIPO DINÂMICO
            ========================================================================== */
@@ -687,7 +676,7 @@
            ========================================================================== */
         .experience-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            grid-template-columns: repeat(3, 1fr);
             gap: 1.5rem;
         }
 
@@ -699,6 +688,7 @@
             box-shadow: var(--shadow);
             display: flex;
             flex-direction: column;
+            height: 100%;
             gap: 0.45rem;
             transition: var(--transition);
         }
@@ -726,31 +716,9 @@
             color: var(--text-muted);
         }
 
-        .certifications-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 1.5rem;
-        }
-
-        .certification-card {
-            background-color: var(--bg-card);
-            border: 1px solid var(--border-color);
-            border-radius: 0.85rem;
-            padding: 1.5rem;
-            box-shadow: var(--shadow);
-            display: flex;
-            flex-direction: column;
-            gap: 0.5rem;
-            transition: var(--transition);
-        }
-
-        .certification-card:hover {
-            border-color: var(--accent);
-        }
-
-        .certification-link {
-            margin-top: 0.5rem;
-            padding-top: 0.75rem;
+        .experience-link {
+            margin-top: auto;
+            padding-top: 0.85rem;
             border-top: 1px solid var(--border-color);
             display: inline-flex;
             align-items: center;
@@ -760,7 +728,7 @@
             transition: var(--transition);
         }
 
-        .certification-link:hover {
+        .experience-link:hover {
             color: var(--accent-hover);
         }
 
@@ -800,6 +768,12 @@
         /* ==========================================================================
            10. RESPONSIVIDADE (TELEMÓVEL E TABLET)
            ========================================================================== */
+        @media (max-width: 900px) {
+            .experience-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
         @media (max-width: 860px) {
             .nav-links a {
                 display: none;
@@ -831,6 +805,12 @@
 
             .hero-actions {
                 justify-content: center;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .experience-grid {
+                grid-template-columns: 1fr;
             }
         }
     </style>
@@ -1141,46 +1121,62 @@
                 </div>
 
                 <div class="experience-grid">
-                    <!-- SUBSTITUIR AQUI: Ajusta datas ou detalhes adicionais caso pretendas -->
+                    <!-- 1. CERTIFICAÇÃO ONU -->
                     <article class="experience-card">
-                        <span class="experience-meta">Organização Académica</span>
-                        <h3 class="experience-title">Organização do Seminário “Energia, Ambiente e Recursos Hídricos”</h3>
-                        <p class="experience-org">ESTG, UPG (Guarda)</p>
-                    </article>
-
-                    <article class="experience-card">
-                        <span class="experience-meta">Abr 2026 • Certificação</span>
-                        <h3 class="experience-title">Certificação "Circular Horizons: CE&amp;E Research Talks"</h3>
-                        <p class="experience-org">UNITA, Universitas Montium</p>
-                    </article>
-
-                    <article class="experience-card">
-                        <span class="experience-meta">Set 2025 – Jan 2026 • Voluntariado</span>
-                        <h3 class="experience-title">Estudante Voluntário no Banco Alimentar Contra a Fome</h3>
-                        <p class="experience-org">Ação Social e Apoio Comunitário</p>
-                    </article>
-
-                    <article class="experience-card">
-                        <span class="experience-meta">Seminários e Fóruns</span>
-                        <h3 class="experience-title">Seminário "Incêndios na Serra da Estrela" &amp; 3.ª Edição do Fórum de Empregabilidade</h3>
-                        <p class="experience-org">Clubes Rotários da Beira Serra &amp; UPG</p>
-                    </article>
-                </div>
-
-                <div class="subsection-header">
-                    <span class="section-eyebrow">Certifications</span>
-                    <h3 class="subsection-title">Certificações</h3>
-                </div>
-
-                <div class="certifications-grid">
-                    <article class="certification-card">
-                        <span class="experience-meta">Dezembro 2026 • Certificação</span>
-                        <h4 class="experience-title">Net Zero 101: What, Why and How</h4>
+                        <span class="experience-meta">DEZEMBRO 2026 • CERTIFICAÇÃO</span>
+                        <h3 class="experience-title">Net Zero 101: What, Why and How</h3>
                         <p class="experience-org">United Nations University (UNU-IAS) / UN CC:e-Learn</p>
                         <!-- SUBSTITUIR AQUI: Garante que o ficheiro 'certificado-onu-netzero.pdf' está carregado na raiz do repositório -->
-                        <a href="certificado-onu-netzero.pdf" target="_blank" rel="noopener noreferrer" class="certification-link">
+                        <a href="certificado-onu-netzero.pdf" target="_blank" rel="noopener noreferrer" class="experience-link">
                             <span>Ver Certificado (PDF) ↗</span>
                         </a>
+                    </article>
+
+                    <!-- 2. CERTIFICAÇÃO CIRCULAR HORIZONS -->
+                    <article class="experience-card">
+                        <span class="experience-meta">ABR 2026 • CERTIFICAÇÃO</span>
+                        <h3 class="experience-title">Certificação "Circular Horizons: CE&amp;E Research Talks"</h3>
+                        <p class="experience-org">UNITA, Universitas Montium</p>
+                        <!-- SUBSTITUIR AQUI: Garante que o ficheiro 'certificado-circular-horizons.pdf' está carregado na raiz do repositório -->
+                        <a href="certificado-circular-horizons.pdf" target="_blank" rel="noopener noreferrer" class="experience-link">
+                            <span>Ver Certificado (PDF) ↗</span>
+                        </a>
+                    </article>
+
+                    <!-- 3. SEMINÁRIO INCÊNDIOS NA SERRA DA ESTRELA -->
+                    <article class="experience-card">
+                        <span class="experience-meta">SEMINÁRIO • CERTIFICAÇÃO</span>
+                        <h3 class="experience-title">Seminário "Incêndios na Serra da Estrela — Lições do Passado e Ação no Presente"</h3>
+                        <p class="experience-org">Clubes Rotários da Beira Serra &amp; IPG</p>
+                        <!-- SUBSTITUIR AQUI: Garante que o ficheiro 'certificado-seminario-fogos.pdf' está carregado na raiz do repositório -->
+                        <a href="certificado-seminario-fogos.pdf" target="_blank" rel="noopener noreferrer" class="experience-link">
+                            <span>Ver Certificado (PDF) ↗</span>
+                        </a>
+                    </article>
+
+                    <!-- 4. FÓRUM DE EMPREGABILIDADE -->
+                    <article class="experience-card">
+                        <span class="experience-meta">FÓRUM • CERTIFICAÇÃO</span>
+                        <h3 class="experience-title">3.ª Edição do Fórum de Empregabilidade</h3>
+                        <p class="experience-org">IPG</p>
+                        <!-- SUBSTITUIR AQUI: Garante que o ficheiro 'certificado-forum-empregabilidade.pdf' está carregado na raiz do repositório -->
+                        <a href="certificado-forum-empregabilidade.pdf" target="_blank" rel="noopener noreferrer" class="experience-link">
+                            <span>Ver Certificado (PDF) ↗</span>
+                        </a>
+                    </article>
+
+                    <!-- 5. ORGANIZAÇÃO DO SEMINÁRIO -->
+                    <article class="experience-card">
+                        <span class="experience-meta">ORGANIZAÇÃO ACADÉMICA</span>
+                        <h3 class="experience-title">Organização do Seminário “Energia, Ambiente e Recursos Hídricos”</h3>
+                        <p class="experience-org">ESTG, IPG (Guarda)</p>
+                    </article>
+
+                    <!-- 6. BANCO ALIMENTAR -->
+                    <article class="experience-card">
+                        <span class="experience-meta">SET 2025 – JAN 2026 • VOLUNTARIADO</span>
+                        <h3 class="experience-title">Estudante Voluntário no Banco Alimentar Contra a Fome</h3>
+                        <p class="experience-org">Ação Social e Apoio Comunitário</p>
                     </article>
                 </div>
             </div>
